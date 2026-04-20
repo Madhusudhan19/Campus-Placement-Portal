@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Placement Portal - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+
+    <div class="login-wrapper">
+        <div class="login-card glass-panel">
+            <h2>Campus Placement Portal</h2>
+            <p class="subtitle">Secure Student Gateway</p>
+            
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="usn">USN</label>
+                    <input type="text" id="usn" placeholder="Enter your USN" required autocomplete="off">
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                
+                <button type="submit" class="btn-primary">Authenticate</button>
+                <p id="error-msg" class="error-message"></p>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Campus Placement Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <nav class="navbar">
+        <div class="nav-brand">Placement Portal</div>
+        <div class="nav-user">
+            <span id="student-name">Welcome, Student</span>
+            <button id="logout-btn" class="btn-logout">Logout</button>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+        <div class="section">
+            <h3>Your Recent Applications</h3>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Company</th>
+                        <th>Role</th>
+                        <th>Date Applied</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="application-table-body">
+                    </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h3>New Placement Drives</h3>
+            <div id="drives-container" class="drives-grid">
+                </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
